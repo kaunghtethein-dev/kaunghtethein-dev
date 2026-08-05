@@ -40,19 +40,17 @@ Passionate about building scalable web applications with C#, ASP.NET Core and th
 
 ## 🌐 Connect With Me
 
-<p>
+<div>
 
 <a href="https://www.linkedin.com/in/kaung-htet-hein/">
-<img src="https://skillicons.dev/icons?i=linkedin" height="30"/>
+<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
 </a>
-
-&nbsp;
 
 <a href="mailto:kaunghtethein27801@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="30"/>
+<img src="https://skillicons.dev/icons?i=gmail" height="40"/>
 </a>
 
-</p>
+</div>
 
 ---
 
