@@ -14,8 +14,6 @@ Passionate about building scalable web applications with C#, ASP.NET Core and th
 - 🌱 Currently learning **AWS, Docker, Redis, Kafka and System Design**
 - 💬 Ask me about **C#, ASP.NET Core, Blazor, Entity Framework Core, SQL Server and REST APIs**
 - 🎯 Interested in backend engineering, cloud technologies and scalable application architecture
-- 🇲🇲 From Myanmar • Currently based in Thailand
-- ⚡ Fun fact: I enjoy learning how frameworks work behind the scenes.
 
 ---
 
@@ -42,9 +40,6 @@ Passionate about building scalable web applications with C#, ASP.NET Core and th
 
 <div>
 
-<a href="https://www.linkedin.com/in/kaung-htet-hein/">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
 
 <a href="mailto:kaunghtethein27801@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
@@ -56,7 +51,6 @@ Passionate about building scalable web applications with C#, ASP.NET Core and th
 
 ## 📚 Currently Learning
 
-- ASP.NET Core
 - AWS Cloud
 - Docker
 - Redis
